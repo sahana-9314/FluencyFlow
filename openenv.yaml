@@ -1,0 +1,17 @@
+name: FluencyFlow
+version: 1.0.0
+description: "AI-driven speech coaching for stuttering management and public speaking anxiety."
+tags: ["healthcare", "coaching", "psychology", "speech-therapy"]
+tasks:
+  - id: "easy_intro"
+    name: "Safe Introduction"
+    description: "Low-pressure 1-on-1 setting to practice basic fluency."
+    difficulty: "easy"
+  - id: "med_interview"
+    name: "Job Interview"
+    description: "High-pressure scenario with a distracted audience."
+    difficulty: "medium"
+  - id: "hard_keynote"
+    name: "Public Keynote"
+    description: "Maximum pressure scenario with frequent speech blocks."
+    difficulty: "hard"
